@@ -2,7 +2,7 @@
   "name": "Sistema de Paradas",
   "short_name": "Paradas",
   "description": "Sistema de gestão de paradas de manutenção industrial",
-  "start_url": "https://script.google.com/macros/s/COLE_SEU_ID_DE_IMPLANTACAO_AQUI/exec",
+  "start_url": "https://script.google.com/macros/s/AKfycby6gzWsBO0paT95QDeKmfrjyZqmNUgaM7k_vvFvGDIopw0TH1P6nxVJ6r44ddFKXop0/exec",
   "display": "standalone",
   "background_color": "#0a0c10",
   "theme_color": "#0a0c10",
